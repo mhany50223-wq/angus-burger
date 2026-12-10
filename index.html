@@ -667,7 +667,7 @@ function buildMenu(){
     var html = '<div class="section-head"><h2>' + esc(sec.title) + '</h2><span class="en">' + esc(sec.en) + '</span></div>';
     if (sec.note) html += '<p class="section-note">' + esc(sec.note) + '</p>';
     if (sec.img){
-      html += '<figure class="showcase"><img src="' + sec.img.src + '" alt="' + esc(sec.img.alt) + '" loading="lazy" /><figcaption>' + esc(sec.img.cap) + ' — صورة توضيحية</figcaption></figure>';
+      html += '<figure class="showcase"><img src="' + sec.img.src + '" alt="' + esc(sec.img.alt) + '" loading="lazy" /><figcaption>' + esc(sec.img.cap) + '</figcaption></figure>';
     }
     html += '<div class="grid">' + sec.items.map(function(it, i){ return cardHTML(sec, it, i); }).join("") + '</div>';
     section.innerHTML = html;
